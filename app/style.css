@@ -1,0 +1,53 @@
+.hidden{
+    display: none;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background:linear-gradient(135deg,#5894a5,#30353c);
+    font-family:Arial,sans-serif;
+}
+.container{
+    background:rgba(27, 2, 2, 0.15);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.2);
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+}
+
+#city-input{
+    width: 60%;
+    padding:10px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+#get-weather-btn{
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#04090f;
+    color:rgb(209, 196, 196);
+    transition:.3s;
+}
+#get-weather-btn:hover{
+    transform:translateY(-2px);
+}
+#weather-info{
+    margin-top: 20px;
+    background:rgba(205, 12, 12, 0.2);
+    padding:15px;
+    border-radius:15px;
+}
+
+#error-message{
+    color: rgb(251, 0, 0);
+    margin-top: 20px;
+}
